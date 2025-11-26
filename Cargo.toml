@@ -1,0 +1,26 @@
+[package]
+name = "MScriptKeypairRust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# 命令行参数解析
+clap = { version = "4.5", features = ["derive"] }
+
+# 随机数生成
+rand = "0.8"
+
+# 确定性随机数生成器（用于从 seed 生成密钥）
+rand_chacha = "0.3"
+
+# Base64 编码
+base64 = "0.22"
+
+# X25519 密钥交换
+x25519-dalek = { version = "2.0", features = ["static_secrets"] }
+
+# Blake3 哈希算法
+blake3 = "1.5"
+
+# ML-KEM-768 (Kyber)
+fips203 = "0.4"
